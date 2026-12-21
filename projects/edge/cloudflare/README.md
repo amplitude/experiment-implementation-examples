@@ -17,6 +17,8 @@ First, install project dependencies, then configure the `wrangler.toml` and fina
 
 ### Install dependencies
 
+Wrangler 4 requires Node.js 22.19 or later.
+
 ```
 yarn install
 ```
